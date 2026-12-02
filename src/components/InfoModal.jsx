@@ -3,6 +3,7 @@ import React, { useState } from 'react';
 import styled, { keyframes } from 'styled-components';
 import GitHubButton from 'react-github-btn';
 import StyledButton from './StyledButton';
+import DongDongPark from './DongDongPark';
 const AniSlideLeft = keyframes`
 from{
   transform:translateX(100%)
@@ -46,6 +47,10 @@ const StyledModal = styled.section`
     align-items: center;
     margin-bottom: 0.8rem;
   }
+  .ddp {
+    justify-content: flex-start;
+    margin-bottom: 0.8rem;
+  }
   .copyright {
     font-size: 0.5rem;
     a {
@@ -66,6 +71,7 @@ const Modal = () => (
         Star
       </GitHubButton>
     </div>
+    <DongDongPark lang="zh" className="ddp" />
     <div className="copyright">
       <a rel="noopener noreferrer" target="_blank" href="http://www.beian.miit.gov.cn/">
         京 ICP 备 16015459 号 -1
